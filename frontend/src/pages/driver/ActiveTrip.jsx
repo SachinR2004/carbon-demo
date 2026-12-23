@@ -620,8 +620,10 @@ export default function ActiveTrip() {
               'Finalizing trip…'
             ) : isAtDestination ? (
               <><CheckCircle2 size={18} /> Complete Trip & Save to History</>
+            ) : navigating ? (
+              'Reach the destination to finish'
             ) : (
-              ` Reach the destination to finish (${distToDestM != null ? fmtDist(distToDestM) : fmtDist(remainingM)} away)`
+              `Reach the destination to finish (${distToDestM != null ? fmtDist(distToDestM) : fmtDist(remainingM)} away)`
             )}
           </button>
         </div>
