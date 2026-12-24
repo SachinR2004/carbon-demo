@@ -194,7 +194,7 @@ export default function DriverApprovals() {
                     rel="noreferrer"
                     className="p-3 bg-blue-50 border border-blue-200 text-blue-700 rounded-xl font-bold flex items-center justify-between hover:bg-blue-100 transition"
                   >
-                    <span>View Uploaded License Document (PDF/Image)</span>
+                    <span>  </span>
                     <FileText size={16} />
                   </a>
                 </div>
